@@ -1,6 +1,6 @@
 baseURL = 'https://jaeloco.github.io/'
 languageCode = 'ko-kr'
-title = 'My Blog'
+title = 'Jaeloco Blog'
 theme = 'Hugo-Gruvbox-Theme'
 
 [params]

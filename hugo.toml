@@ -1,0 +1,27 @@
+baseURL = 'https://jaeloco.github.io/'
+languageCode = 'ko-kr'
+title = 'My Blog'
+theme = 'Hugo-Gruvbox-Theme'
+
+[params]
+description = 'My Security Study Notes'
+
+[[menu.main]]
+name = 'Home'
+url = '/'
+weight = 1
+
+[[menu.main]]
+name = 'Posts'
+url = '/posts/'
+weight = 2
+
+[[menu.main]]
+name = 'Tags'
+url = '/tags/'
+weight = 3
+
+[[menu.main]]
+name = 'About'
+url = '/about/'
+weight = 4
